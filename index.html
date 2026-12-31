@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080D20">
+  <meta name="robots" content="noindex, nofollow">
+  <title>A Letter Written in the Stars</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Charm:wght@400;700&family=Noto+Serif+Thai:wght@300;400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <canvas id="far" aria-hidden="true"></canvas>
+  <canvas id="near" aria-hidden="true"></canvas>
+  <canvas id="city" aria-hidden="true"></canvas>
+  <div class="fog" aria-hidden="true"></div>
+
+  <button id="sound" class="sound" aria-pressed="false">♪ <span>เปิดเสียง</span></button>
+
+  <main>
+    <section class="scene active" data-scene="intro">
+      <h1>Tonight is a Special Night</h1>
+      <p>มีบางอย่างพิเศษที่ฟิกซ์เตรียมไว้ให้โอปอ</p>
+      <button id="start" class="btn">เริ่มต้นค่ำคืนพิเศษ ♡</button>
+    </section>
+
+    <section class="scene" data-scene="wish">
+      <h2>Make a Wish, Opa...</h2>
+      <p id="quote" class="quote">Every star in the sky reminds me of you.</p>
+      <button id="launch" class="btn low">จุดพลุเลย! 🎆</button>
+    </section>
+
+    <section class="scene" data-scene="gift">
+      <h2>A Special Letter For Opa</h2>
+      <button id="envelope" class="envelope" aria-label="เปิดจดหมาย">
+        <span class="back"></span>
+        <span class="slip">♡</span>
+        <span class="front"></span>
+        <span class="flap"></span>
+        <span class="seal">♥</span>
+      </button>
+      <p>มีบางอย่างที่ฟิกซ์อยากบอกเธอ...</p>
+      <button id="open" class="btn">เปิดจดหมาย ♡</button>
+    </section>
+
+    <section class="scene" data-scene="letter">
+      <article id="paper" class="paper" tabindex="0" aria-label="จดหมายจากฟิกซ์">
+        <span class="deco d1" aria-hidden="true">☄</span>
+        <span class="deco d2" aria-hidden="true">♡</span>
+        <h2 class="line">ถึงโอปอ ♡</h2>
+        <p class="line">Happy New Year 2027 นะ</p>
+        <p class="line">ปีใหม่แล้วนะ ฟิกซ์อยากขอบคุณโอปอสำหรับทุกช่วงเวลาที่ผ่านมา ขอบคุณที่เข้ามาเป็นส่วนหนึ่งในชีวิต และทำให้มีเรื่องราวดี ๆ เกิดขึ้นมากมาย</p>
+        <p class="line">ฟิกซ์หวังว่าปีใหม่นี้จะเป็นปีที่ดีสำหรับโอปอ ขอให้มีความสุขมาก ๆ ได้ทำในสิ่งที่ชอบ ประสบความสำเร็จในสิ่งที่ตั้งใจ สุขภาพแข็งแรง และมีรอยยิ้มในทุก ๆ วัน</p>
+        <p class="line">ไม่ว่าปีนี้จะมีเรื่องราวแบบไหนเข้ามา ก็ขอให้โอปอผ่านมันไปได้ด้วยดีนะ</p>
+        <p class="line">สุดท้ายนี้ ฟิกซ์อยากให้รู้ว่าโอปอเป็นคนพิเศษมาก ๆ และฟิกซ์ดีใจที่มีโอปออยู่ในเรื่องราวของตัวเอง</p>
+        <p class="line">ขอให้ปี 2027 เป็นอีกหนึ่งปีที่เต็มไปด้วยความทรงจำดี ๆ นะ</p>
+        <p class="line">Happy New Year, Opa.</p>
+        <p class="line sign">จากฟิกซ์ ♡</p>
+        <button id="skip" class="link">แสดงทั้งหมด</button>
+        <button id="next" class="btn solid" hidden>ไปต่อกันเลย ♡</button>
+      </article>
+    </section>
+
+    <section class="scene" data-scene="end">
+      <p class="year">2027</p>
+      <h2>Happy New Year 2027</h2>
+      <p class="to">To My Opa</p>
+      <p class="from">With Love, Fix ♡</p>
+      <div class="actions">
+        <button id="again" class="link light">อ่านจดหมายอีกครั้ง</button>
+        <button id="replay" class="link light">ดูใหม่ตั้งแต่ต้น</button>
+      </div>
+    </section>
+  </main>
+
+  <noscript><p class="noscript">กรุณาเปิด JavaScript เพื่อชมเซอร์ไพรส์นะ ♡</p></noscript>
+  <script src="script.js"></script>
+</body>
+</html>
